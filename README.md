@@ -1,6 +1,6 @@
 # Hi, I'm Sheheryar
 
-**Manager – Marketing, AI & Automation at Utopia Brands** · **[Lush Coding](https://amazon.lushcoding.com)** · Karachi, Pakistan
+**Manager – Marketing, AI & Automation at Utopia Brands** · Karachi, Pakistan
 
 I work where marketing, AI and automation meet, and I build small, practical web apps in TypeScript and Next.js.
 
@@ -22,10 +22,8 @@ I work where marketing, AI and automation meet, and I build small, practical web
 ## Background
 
 - Manager – Marketing, AI & Automation at Utopia Brands (previously Amazon account management and project management)
-- Lush Coding: an Amazon agency for private-label brands
 - BBA from Iqra University, with certifications in GenAI/LLMs/RAG and IBM IT Project Management
 
 ## Elsewhere
 
 - LinkedIn: [sheheryar-ahmed-16681b62](https://www.linkedin.com/in/sheheryar-ahmed-16681b62)
-- Lush Coding: [amazon.lushcoding.com](https://amazon.lushcoding.com)
